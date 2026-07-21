@@ -1,0 +1,66 @@
+{
+  "default": {
+    "indent_style": "space",
+    "indent_size": 2,
+    "end_of_line": "lf",
+    "insert_final_newline": true,
+    "trim_trailing_whitespace": true
+  },
+  "languages": {
+    "python": {
+      "indent_size": 4,
+      "max_line_length": 88
+    },
+    "go": {
+      "indent_style": "tab",
+      "indent_size": 4
+    },
+    "makefile": {
+      "indent_style": "tab",
+      "indent_size": 4
+    },
+    "rust": {
+      "indent_size": 4,
+      "max_line_length": 100
+    },
+    "shell": {
+      "indent_size": 2,
+      "switch_case_indent": true
+    },
+    "json": {
+      "indent_size": 2
+    },
+    "yaml": {
+      "indent_size": 2
+    },
+    "markdown": {
+      "trim_trailing_whitespace": false
+    },
+    "ssh_config": {
+      "indent_style": "space",
+      "indent_size": 4,
+      "trim_trailing_whitespace": true,
+      "insert_final_newline": true
+    }
+  },
+  "overrides": [
+    {
+      "pattern": "*.md",
+      "settings": {
+        "trim_trailing_whitespace": false
+      }
+    },
+    {
+      "pattern": "Makefile",
+      "settings": {
+        "indent_style": "tab"
+      }
+    },
+    {
+      "pattern": "*.{yml,yaml}",
+      "settings": {
+        "indent_size": 2
+      }
+    }
+  ]
+}
